@@ -28,7 +28,7 @@ https://docs.google.com/spreadsheets/d/1aSQtYLlDlCt7CgA159Q_vuJJbCxpQx-dPw3B-PsM
 ## About me
 
 Hello,
-My name is Nicole. I work as QA Tester in gamedev, testing video games on a daily basis. I am currently expanding my knowledge in the field of manual software testing and database operations, as well as testing REST APIs using Postman. In my daily work, I enjoy identifying and analyzing issues and collaborating with the team.  
+My name is Nicole, and I work as a QA Tester in the game development industry, where I test video games on a daily basis. I am continuously expanding my knowledge and developing my skills in software testing, database operations, and REST API testing using Postman.
 
 
 ---
